@@ -1,0 +1,8 @@
+{
+  "model_name": "HuggingFaceTB/SmolVLM-256M-Instruct",
+  "camera_index": 0,
+  "frame_width": 640,
+  "frame_height": 480,
+  "server_port": 5000
+}
+
